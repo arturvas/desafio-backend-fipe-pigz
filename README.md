@@ -1,12 +1,12 @@
 # Desafio Backend - Plataforma de Negociação de Veículos
-Um cliente de uma concessionária de veículos entrou em contato para criar um sistema com o objetivo de coletar diversas informações sobre veículos. Basicamente, seria um sistema que conteria anúncios de compra e venda de veículos, além da comparação de preços e histórico da Tabela FIPE.
+Um cliente de uma concessionária de veículos entrou em contato para criar um sistema visando coletar diversas informações sobre veículos. Basicamente, seria um sistema que conteria anúncios de compra e venda de veículos, além da comparação de preços e histórico da Tabela FIPE.
 Em resumo, a plataforma deve permitir a negociação de veículos, contendo o máximo de informações possíveis para compra e venda, e pesquisa de preços e histórico da Tabela FIPE. O primeiro passo do projeto será construir uma estrutura inicial com as seguintes funcionalidades:
 
 ## Requisitos do Projeto
 1. **CRUDs**: CRUD para informações do veículo e para informações relacionadas à Tabela FIPE.
 2. **Controle de Acesso (ACL)**: Somente usuários autorizados (administradores) poderão cadastrar informações do veículo e da Tabela FIPE. Deve ser implementado um sistema de permissões granular, permitindo diferentes níveis de acesso.
 3. **Listagem dos veículos**: lista todos os veículos disponíveis para venda.
-4. **Comparação de preços**: Compar o veículo selecionado com a Tabela FIPE, incluindo um campo com o cálculo de diferença de preço.
+4. **Comparação de preços**: Comparar o veículo selecionado com a Tabela FIPE, incluindo um campo com o cálculo de diferença de preço.
 5. **Autenticação via JWT**: Implementar uma solução segura para acesso à API.
 6. **Aplicar conceitos de Domain-Driven Design (DDD)**: Estruturar o sistema em módulos de domínio, como "Veículos", "Tabela FIPE" e "Usuários", aplicando agregados, entidades e repositórios.
 7. **Utilização de DTOs (Data Transfer Objects)**: Criar DTOs para retorno e entrada de dados, garantindo uma melhor separação de responsabilidades.
@@ -15,15 +15,15 @@ Em resumo, a plataforma deve permitir a negociação de veículos, contendo o m�
 
 
 ## Ferramentas e Tecnologias Utilizadas
-- Linguagem: PHP
-- Framework: Symfony
+- Linguagem: C#
+- Framework: ASP.NET
 - Servidor Web: Nginx
-- Banco de Dados: MySQL
+- Banco de Dados: PostgreSQL
 - Arquitetura e comunicação: API RESTful
 - Containerização: Docker
 - Segurança: JWT para autenticação
-- ORM: Doctrine
-- Documentação: Postman, API Dog e Insomnia
+- ORM: EF Core / Dapper
+- Documentação: Insomnia
 - Controle de versão: Git
 
 ## Entrega do Desafio envolve
